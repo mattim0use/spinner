@@ -1,0 +1,5 @@
+{
+  "/api/holders/route": "app/api/holders/route.js",
+  "/wheel/page": "app/wheel/page.js",
+  "/api/proof/route": "app/api/proof/route.js"
+}
